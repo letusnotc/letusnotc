@@ -1471,11 +1471,15 @@
   {
    "date": "2026-12-30",
    "count": 0
+  },
+  {
+   "date": "2026-12-31",
+   "count": 14
   }
  ],
- "total": 160,
- "active": 40,
- "current": 0,
+ "total": 174,
+ "active": 41,
+ "current": 1,
  "longest": 3,
  "best_day": {
   "date": "2026-12-21",
@@ -1532,7 +1536,7 @@
   },
   {
    "month": "2026-12",
-   "total": 54
+   "total": 68
   }
  ]
 }
